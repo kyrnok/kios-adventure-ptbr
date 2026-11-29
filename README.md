@@ -31,7 +31,9 @@ Outras compilações, sistemas operacionais e combinações com mods não foram 
 
 ### Download
 
-Acesse a [seção Releases](https://github.com/kyrnok/kios-adventure-ptbr/releases) para obter o pacote `Kio_Adventure_Traducao_PTBR_1.0.0.zip` quando estiver disponível. Não utilize o ZIP de código-fonte do repositório como instalador.
+**[Baixar tradução PT-BR v1.0.0](https://github.com/kyrnok/kios-adventure-ptbr/releases/download/v1.0.0/Kio_Adventure_Traducao_PTBR_1.0.0.zip)**
+
+[Notas da versão / Release notes](https://github.com/kyrnok/kios-adventure-ptbr/releases/tag/v1.0.0). Não utilize o ZIP de código-fonte do repositório como instalador.
 
 **SHA-256 do pacote v1.0.0:** `3c9fdacdb878094c5c6286a9383f7b3d2697655364c0852b5474a389bdf81afb`
 
