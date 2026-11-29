@@ -35,6 +35,8 @@ Outras compilações, sistemas operacionais e combinações com mods não foram 
 
 [Notas da versão / Release notes](https://github.com/kyrnok/kios-adventure-ptbr/releases/tag/v1.0.0). Não utilize o ZIP de código-fonte do repositório como instalador.
 
+**Distribuição complementar / Alternative distribution:** [GameBanana — Brazilian Portuguese Translation (PT-BR)](https://gamebanana.com/mods/747432). O GameBanana exige autenticação e verificação de idade para visualizar esta publicação. / GameBanana requires sign-in and age verification to view this submission.
+
 **SHA-256 do pacote v1.0.0:** `3c9fdacdb878094c5c6286a9383f7b3d2697655364c0852b5474a389bdf81afb`
 
 ### Instalação
