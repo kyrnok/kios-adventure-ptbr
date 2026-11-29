@@ -31,7 +31,9 @@ Outras compilações, sistemas operacionais e combinações com mods não foram 
 
 ### Download
 
-O pacote oficial será disponibilizado na seção Releases após a aprovação da publicação. Não utilize o ZIP de código-fonte do repositório como instalador.
+Acesse a [seção Releases](https://github.com/kyrnok/kios-adventure-ptbr/releases) para obter o pacote `Kio_Adventure_Traducao_PTBR_1.0.0.zip` quando estiver disponível. Não utilize o ZIP de código-fonte do repositório como instalador.
+
+**SHA-256 do pacote v1.0.0:** `3c9fdacdb878094c5c6286a9383f7b3d2697655364c0852b5474a389bdf81afb`
 
 ### Instalação
 
@@ -74,6 +76,8 @@ Support: iamkyrnok@gmail.com.
 
 Capturas reais da tradução em funcionamento. / Actual in-game screenshots of the translation.
 
+As artes promocionais foram produzidas com IA generativa; não são artes oficiais do jogo. / Promotional artwork was created with generative AI and is not official game artwork.
+
 | Menu principal / Main menu | Diálogos / Dialogue |
 | --- | --- |
 | ![Menu principal traduzido](assets/screenshots/01_menu_principal.png) | ![Diálogo traduzido](assets/screenshots/02_dialogos.png) |
@@ -92,9 +96,9 @@ Capturas reais da tradução em funcionamento. / Actual in-game screenshots of t
 - Assistência técnica e linguística / Technical and linguistic assistance: ChatGPT (OpenAI)
 - Jogo original / Original game: Spacelight Studio and respective rights holders.
 
-Projeto independente, gratuito e não oficial. Todos os direitos da obra original pertencem aos respectivos titulares. Não há vínculo oficial com os desenvolvedores. Consulte os avisos de terceiros no pacote.
+Projeto independente, gratuito e não oficial. Todos os direitos da obra original pertencem aos respectivos titulares. Não há vínculo oficial com os desenvolvedores. A autorização expressa dos titulares para a distribuição da tradução permanece pendente; a utilização dos materiais visuais também não foi expressamente autorizada. Consulte os avisos de terceiros no pacote.
 
-Independent, free and unofficial fan project. All rights to the original work belong to their respective owners. No official affiliation is implied. See the third-party notices included in the package.
+Independent, free and unofficial fan project. All rights to the original work belong to their respective owners. No official affiliation is implied. Express permission from the rights holders to distribute the translation remains pending; the visual materials have not been expressly authorized either. See the third-party notices included in the package.
 
 [Histórico de versões / Changelog](CHANGELOG.md) · [Avisos legais / Disclaimer](DISCLAIMER.md) · [Suporte / Support](SUPPORT.md)
 
