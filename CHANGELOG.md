@@ -2,7 +2,9 @@
 
 ## v1.0.0 — lançamento inicial / Initial release
 
-Publicação pendente de aprovação / Publication pending approval.
+Publicado em 28/11/2026 (horário de Brasília) / Released on November 28, 2026 (Brasília time).
+
+[Release v1.0.0](https://github.com/kyrnok/kios-adventure-ptbr/releases/tag/v1.0.0).
 
 - Localização de diálogos, escolhas, menus, inventário, controles, mapa e créditos.
 - Revisão de concordância referente às amigas de Kio, aviso de abertura e artes da fase do Bug.
