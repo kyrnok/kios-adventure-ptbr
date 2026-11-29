@@ -1,8 +1,10 @@
 # ⛧ Kio's Adventure — Tradução PT-BR
 
+![Kio's Adventure — Tradução PT-BR por KYRNOK](assets/banner.png)
+
 **KYRNOK · KYR-LOC-001 · v1.0.0**
 
-[Português brasileiro](#português-brasileiro) | [English](#english)
+[Português brasileiro](#português-brasileiro) | [English](#english) | [Galeria / Screenshots](#galeria--screenshots)
 
 ## Português brasileiro
 
@@ -67,6 +69,22 @@ The patch covers dialogue, choices, menus, inventory, item descriptions, optiona
 Installation, reinstallation, restoration and offline operation were tested on November 28, 2026. Not every optional route, ending, texture, resolution or achievement has been fully validated. Other builds and operating systems are untested.
 
 Support: iamkyrnok@gmail.com.
+
+## Galeria / Screenshots
+
+Capturas reais da tradução em funcionamento. / Actual in-game screenshots of the translation.
+
+| Menu principal / Main menu | Diálogos / Dialogue |
+| --- | --- |
+| ![Menu principal traduzido](assets/screenshots/01_menu_principal.png) | ![Diálogo traduzido](assets/screenshots/02_dialogos.png) |
+| **Inventário / Inventory** | **Interações / Interactions** |
+| ![Descrição de item traduzida](assets/screenshots/03_inventario.png) | ![Interação traduzida](assets/screenshots/04_interacoes.png) |
+
+**Textos integrados ao cenário / Localized visual assets**
+
+<img src="assets/screenshots/05_texturas.png" alt="Textos de cenário em português brasileiro" width="480">
+
+[Ver galeria completa / View full gallery](assets/screenshots/) · [Capa / Cover](assets/cover.png) · [Arte quadrada / Square artwork](assets/square.png)
 
 ## Créditos / Credits
 
