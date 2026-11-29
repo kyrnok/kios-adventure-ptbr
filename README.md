@@ -78,7 +78,7 @@ Support: iamkyrnok@gmail.com.
 
 Capturas reais da tradução em funcionamento. / Actual in-game screenshots of the translation.
 
-As artes promocionais foram produzidas com IA generativa; não são artes oficiais do jogo. / Promotional artwork was created with generative AI and is not official game artwork.
+As peças promocionais atuais são adaptações não oficiais, baseadas na identidade visual original de Kio's Adventure, com assistência de IA na composição. A arte e os personagens originais pertencem aos respectivos titulares. / The current promotional pieces are unofficial adaptations based on Kio's Adventure's original visual identity, with AI-assisted composition. The original artwork and characters belong to their respective rights holders.
 
 | Menu principal / Main menu | Diálogos / Dialogue |
 | --- | --- |
