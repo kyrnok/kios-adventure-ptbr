@@ -1,2 +1,89 @@
-# kios-adventure-ptbr
-Tradução PT-BR independente de Kio's Adventure por KYRNOK.
+# ⛧ Kio's Adventure — Tradução PT-BR
+
+**KYRNOK · KYR-LOC-001 · v1.0.0**
+
+[Português brasileiro](#português-brasileiro) | [English](#english)
+
+## Português brasileiro
+
+Uma tradução independente, gratuita e não oficial de Kio's Adventure para português brasileiro, desenvolvida com assistência de inteligência artificial e revisada em jogo.
+
+### Conteúdo
+
+- Diálogos, escolhas e menus.
+- Inventário, descrições de itens, mapa e controles.
+- Textos de salas opcionais, créditos e artes da fase do Bug.
+- Instalador e restaurador com verificação de integridade e backups.
+- Funcionamento offline após obter o pacote.
+
+### Compatibilidade
+
+| Item | Requisito |
+| --- | --- |
+| Jogo | Kio's Adventure — Steam para Windows |
+| Versão de referência | 1.0.3 |
+| Sistema | Windows com Windows PowerShell 5.1 |
+| Outros | Cópia do jogo, permissão de escrita e espaço para backups |
+
+Outras compilações, sistemas operacionais e combinações com mods não foram homologados.
+
+### Download
+
+O pacote oficial será disponibilizado na seção Releases após a aprovação da publicação. Não utilize o ZIP de código-fonte do repositório como instalador.
+
+### Instalação
+
+1. Feche o jogo e extraia todo o ZIP da tradução, mantendo a estrutura das pastas.
+2. Execute `Instalar.cmd`.
+3. Confira a pasta identificada. Se solicitada, abra a Steam, clique com o botão direito no jogo e selecione **Gerenciar > Explorar arquivos locais**. Informe a pasta que contém `game.exe` e `game_Data`.
+4. Aguarde a confirmação de instalação.
+5. Abra o jogo e selecione **English** no menu de idiomas para jogar em português brasileiro.
+6. Guarde o pacote e os backups `.bak` na pasta `game_Data`.
+
+### Desinstalação
+
+Feche o jogo, execute `Restaurar.cmd` para a mesma instalação e aguarde a confirmação. Preserve os backups. Consulte o `LEIA-ME.txt` do pacote para instruções completas e solução de problemas.
+
+### Testes e limitações
+
+A campanha foi concluída e revisada durante o desenvolvimento. A instalação, reinstalação, restauração, funcionamento offline e correção visual da fase do Bug foram testados por KYRNOK em 28/11/2026. A tabela principal contém 1.150 registros, incluindo referências técnicas; isso não equivale a 1.150 falas distintas.
+
+Nem todas as rotas opcionais, finais, texturas, resoluções e conquistas foram integralmente validadas. O patch não grava em saves, configurações pessoais, executáveis, bibliotecas Steam ou DRM, conforme a documentação do pacote. Não desative as proteções do Windows para instalar a tradução.
+
+### Suporte
+
+Contato: **iamkyrnok@gmail.com**. Informe o identificador KYR-LOC-001, versões do jogo e da tradução, descrição do problema e, se possível, uma captura sem informações pessoais.
+
+## English
+
+An independent, free and unofficial Brazilian Portuguese fan translation of Kio's Adventure by KYRNOK, developed with AI assistance and reviewed in-game.
+
+The patch covers dialogue, choices, menus, inventory, item descriptions, optional rooms, map, controls, credits and visual assets in the Bug stage. It requires a copy of the Steam game for Windows (reference version 1.0.3), Windows PowerShell 5.1, write access and free disk space for backups.
+
+**Installation:** close the game, extract the full translation package, run `Instalar.cmd`, verify the game folder, wait for confirmation and select **English** in the game's language menu to play in Brazilian Portuguese.
+
+**Restoration:** close the game, run `Restaurar.cmd` for the same installation and preserve your backups. See the included `LEIA-ME.txt` for detailed instructions.
+
+Installation, reinstallation, restoration and offline operation were tested on November 28, 2026. Not every optional route, ending, texture, resolution or achievement has been fully validated. Other builds and operating systems are untested.
+
+Support: iamkyrnok@gmail.com.
+
+## Créditos / Credits
+
+- Projeto, localização, revisão e testes / Project, localization, review and testing: **KYRNOK**
+- Assistência técnica e linguística / Technical and linguistic assistance: ChatGPT (OpenAI)
+- Jogo original / Original game: Spacelight Studio and respective rights holders.
+
+Projeto independente, gratuito e não oficial. Todos os direitos da obra original pertencem aos respectivos titulares. Não há vínculo oficial com os desenvolvedores. Consulte os avisos de terceiros no pacote.
+
+Independent, free and unofficial fan project. All rights to the original work belong to their respective owners. No official affiliation is implied. See the third-party notices included in the package.
+
+[Histórico de versões / Changelog](CHANGELOG.md) · [Avisos legais / Disclaimer](DISCLAIMER.md) · [Suporte / Support](SUPPORT.md)
+
+---
+
+**⛧ KYRNOK**
+
+*One identity. Many worlds.*
+
+*The one who belongs to the darkness.*
